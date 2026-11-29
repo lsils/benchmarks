@@ -1,0 +1,929 @@
+.model arbiter
+.inputs priority[0] priority[1] priority[2] priority[3] priority[4] priority[5] priority[6] priority[7] priority[8] priority[9] priority[10] priority[11] priority[12] priority[13] priority[14] priority[15] priority[16] priority[17] priority[18] priority[19] priority[20] priority[21] priority[22] priority[23] priority[24] priority[25] priority[26] priority[27] priority[28] priority[29] priority[30] priority[31] priority[32] priority[33] priority[34] priority[35] priority[36] priority[37] priority[38] priority[39] priority[40] priority[41] priority[42] priority[43] priority[44] priority[45] priority[46] priority[47] priority[48] priority[49] priority[50] priority[51] priority[52] priority[53] priority[54] priority[55] priority[56] priority[57] priority[58] priority[59] priority[60] priority[61] priority[62] priority[63] priority[64] priority[65] priority[66] priority[67] priority[68] priority[69] priority[70] priority[71] priority[72] priority[73] priority[74] priority[75] priority[76] priority[77] priority[78] priority[79] priority[80] priority[81] priority[82] priority[83] priority[84] priority[85] priority[86] priority[87] priority[88] priority[89] priority[90] priority[91] priority[92] priority[93] priority[94] priority[95] priority[96] priority[97] priority[98] priority[99] priority[100] priority[101] priority[102] priority[103] priority[104] priority[105] priority[106] priority[107] priority[108] priority[109] priority[110] priority[111] priority[112] priority[113] priority[114] priority[115] priority[116] priority[117] priority[118] priority[119] priority[120] priority[121] priority[122] priority[123] priority[124] priority[125] priority[126] priority[127] req[0] req[1] req[2] req[3] req[4] req[5] req[6] req[7] req[8] req[9] req[10] req[11] req[12] req[13] req[14] req[15] req[16] req[17] req[18] req[19] req[20] req[21] req[22] req[23] req[24] req[25] req[26] req[27] req[28] req[29] req[30] req[31] req[32] req[33] req[34] req[35] req[36] req[37] req[38] req[39] req[40] req[41] req[42] req[43] req[44] req[45] req[46] req[47] req[48] req[49] req[50] req[51] req[52] req[53] req[54] req[55] req[56] req[57] req[58] req[59] req[60] req[61] req[62] req[63] req[64] req[65] req[66] req[67] req[68] req[69] req[70] req[71] req[72] req[73] req[74] req[75] req[76] req[77] req[78] req[79] req[80] req[81] req[82] req[83] req[84] req[85] req[86] req[87] req[88] req[89] req[90] req[91] req[92] req[93] req[94] req[95] req[96] req[97] req[98] req[99] req[100] req[101] req[102] req[103] req[104] req[105] req[106] req[107] req[108] req[109] req[110] req[111] req[112] req[113] req[114] req[115] req[116] req[117] req[118] req[119] req[120] req[121] req[122] req[123] req[124] req[125] req[126] req[127]
+.outputs grant[0] grant[1] grant[2] grant[3] grant[4] grant[5] grant[6] grant[7] grant[8] grant[9] grant[10] grant[11] grant[12] grant[13] grant[14] grant[15] grant[16] grant[17] grant[18] grant[19] grant[20] grant[21] grant[22] grant[23] grant[24] grant[25] grant[26] grant[27] grant[28] grant[29] grant[30] grant[31] grant[32] grant[33] grant[34] grant[35] grant[36] grant[37] grant[38] grant[39] grant[40] grant[41] grant[42] grant[43] grant[44] grant[45] grant[46] grant[47] grant[48] grant[49] grant[50] grant[51] grant[52] grant[53] grant[54] grant[55] grant[56] grant[57] grant[58] grant[59] grant[60] grant[61] grant[62] grant[63] grant[64] grant[65] grant[66] grant[67] grant[68] grant[69] grant[70] grant[71] grant[72] grant[73] grant[74] grant[75] grant[76] grant[77] grant[78] grant[79] grant[80] grant[81] grant[82] grant[83] grant[84] grant[85] grant[86] grant[87] grant[88] grant[89] grant[90] grant[91] grant[92] grant[93] grant[94] grant[95] grant[96] grant[97] grant[98] grant[99] grant[100] grant[101] grant[102] grant[103] grant[104] grant[105] grant[106] grant[107] grant[108] grant[109] grant[110] grant[111] grant[112] grant[113] grant[114] grant[115] grant[116] grant[117] grant[118] grant[119] grant[120] grant[121] grant[122] grant[123] grant[124] grant[125] grant[126] grant[127] anyGrant
+.names priority[0] priority[1] req[0] req[1] n257
+1-00 1
+-1-0 1
+.names priority[2] priority[3] priority[4] req[2] req[3] n257 n258
+---001 1
+1--00- 1
+-1--0- 1
+--1--- 1
+.names priority[5] priority[6] req[4] req[5] n258 n260
+--001 1
+1--0- 1
+-1--- 1
+.names priority[7] priority[8] req[6] req[7] n260 n261
+--001 1
+1--0- 1
+-1--- 1
+.names priority[9] priority[10] req[8] req[9] req[10] n261 n263
+--0001 1
+1--00- 1
+-1--0- 1
+.names priority[11] priority[12] priority[13] req[11] req[12] n263 n264
+---001 1
+1--00- 1
+-1--0- 1
+--1--- 1
+.names priority[14] priority[15] req[13] req[14] n264 n265
+--001 1
+1--0- 1
+-1--- 1
+.names priority[16] priority[17] req[15] req[16] n265 n267
+--001 1
+1--0- 1
+-1--- 1
+.names priority[18] priority[19] req[17] req[18] n267 n268
+--001 1
+1--0- 1
+-1--- 1
+.names priority[20] priority[21] req[19] req[20] n268 n270
+--001 1
+1--0- 1
+-1--- 1
+.names priority[22] priority[23] req[21] req[22] n270 n271
+--001 1
+1--0- 1
+-1--- 1
+.names priority[24] priority[25] req[23] req[24] n271 n272
+--001 1
+1--0- 1
+-1--- 1
+.names priority[26] priority[27] req[25] req[26] n272 n274
+--001 1
+1--0- 1
+-1--- 1
+.names priority[28] priority[29] req[27] req[28] n274 n275
+--001 1
+1--0- 1
+-1--- 1
+.names priority[30] priority[31] req[29] req[30] n275 n276
+--001 1
+1--0- 1
+-1--- 1
+.names priority[32] priority[33] req[31] req[32] n276 n278
+--001 1
+1--0- 1
+-1--- 1
+.names priority[34] priority[35] req[33] req[34] n278 n279
+--001 1
+1--0- 1
+-1--- 1
+.names priority[36] priority[37] req[35] req[36] n279 n281
+--001 1
+1--0- 1
+-1--- 1
+.names priority[38] priority[39] req[37] req[38] n281 n282
+--001 1
+1--0- 1
+-1--- 1
+.names priority[40] priority[41] req[39] req[40] n282 n284
+--001 1
+1--0- 1
+-1--- 1
+.names priority[42] priority[43] req[41] req[42] n284 n285
+--001 1
+1--0- 1
+-1--- 1
+.names priority[44] priority[45] req[43] req[44] n285 n286
+--001 1
+1--0- 1
+-1--- 1
+.names priority[46] priority[47] req[45] req[46] n286 n288
+--001 1
+1--0- 1
+-1--- 1
+.names priority[48] priority[49] req[47] req[48] n288 n289
+--001 1
+1--0- 1
+-1--- 1
+.names priority[50] priority[51] req[49] req[50] n289 n290
+--001 1
+1--0- 1
+-1--- 1
+.names priority[52] priority[53] req[51] req[52] n290 n292
+--001 1
+1--0- 1
+-1--- 1
+.names priority[54] priority[55] req[53] req[54] n292 n293
+--001 1
+1--0- 1
+-1--- 1
+.names priority[56] priority[57] req[55] req[56] n293 n295
+--001 1
+1--0- 1
+-1--- 1
+.names priority[58] priority[59] req[57] req[58] n295 n296
+--001 1
+1--0- 1
+-1--- 1
+.names priority[60] priority[61] req[59] req[60] n296 n298
+--001 1
+1--0- 1
+-1--- 1
+.names priority[62] priority[63] req[61] req[62] n298 n299
+--001 1
+1--0- 1
+-1--- 1
+.names priority[64] priority[65] req[63] req[64] n299 n300
+--001 1
+1--0- 1
+-1--- 1
+.names priority[66] priority[67] req[65] req[66] n300 n302
+--001 1
+1--0- 1
+-1--- 1
+.names priority[68] priority[69] req[67] req[68] n302 n303
+--001 1
+1--0- 1
+-1--- 1
+.names priority[70] priority[71] req[69] req[70] n303 n304
+--001 1
+1--0- 1
+-1--- 1
+.names priority[72] priority[73] req[71] req[72] n304 n306
+--001 1
+1--0- 1
+-1--- 1
+.names priority[74] priority[75] req[73] req[74] n306 n307
+--001 1
+1--0- 1
+-1--- 1
+.names priority[76] priority[77] req[75] req[76] n307 n309
+--001 1
+1--0- 1
+-1--- 1
+.names priority[78] priority[79] req[77] req[78] n309 n310
+--001 1
+1--0- 1
+-1--- 1
+.names priority[80] priority[81] req[79] req[80] n310 n312
+--001 1
+1--0- 1
+-1--- 1
+.names priority[82] priority[83] req[81] req[82] n312 n313
+--001 1
+1--0- 1
+-1--- 1
+.names priority[84] priority[85] req[83] req[84] n313 n314
+--001 1
+1--0- 1
+-1--- 1
+.names priority[86] priority[87] req[85] req[86] n314 n316
+--001 1
+1--0- 1
+-1--- 1
+.names priority[88] priority[89] req[87] req[88] n316 n317
+--001 1
+1--0- 1
+-1--- 1
+.names priority[90] priority[91] req[89] req[90] n317 n318
+--001 1
+1--0- 1
+-1--- 1
+.names priority[92] priority[93] req[91] req[92] n318 n320
+--001 1
+1--0- 1
+-1--- 1
+.names priority[94] priority[95] req[93] req[94] n320 n321
+--001 1
+1--0- 1
+-1--- 1
+.names priority[96] priority[97] req[95] req[96] n321 n323
+--001 1
+1--0- 1
+-1--- 1
+.names priority[98] priority[99] req[97] req[98] n323 n324
+--001 1
+1--0- 1
+-1--- 1
+.names priority[100] priority[101] req[99] req[100] n324 n326
+--001 1
+1--0- 1
+-1--- 1
+.names priority[102] priority[103] req[101] req[102] n326 n327
+--001 1
+1--0- 1
+-1--- 1
+.names priority[104] priority[105] req[103] req[104] n327 n328
+--001 1
+1--0- 1
+-1--- 1
+.names priority[106] priority[107] req[105] req[106] n328 n330
+--001 1
+1--0- 1
+-1--- 1
+.names priority[108] priority[109] req[107] req[108] n330 n331
+--001 1
+1--0- 1
+-1--- 1
+.names priority[110] priority[111] req[109] req[110] n331 n332
+--001 1
+1--0- 1
+-1--- 1
+.names priority[112] priority[113] req[111] req[112] n332 n334
+--001 1
+1--0- 1
+-1--- 1
+.names priority[114] priority[115] req[113] req[114] n334 n335
+--001 1
+1--0- 1
+-1--- 1
+.names priority[116] priority[117] req[115] req[116] n335 n337
+--001 1
+1--0- 1
+-1--- 1
+.names priority[118] priority[119] req[117] req[118] n337 n338
+--001 1
+1--0- 1
+-1--- 1
+.names priority[120] priority[121] req[119] req[120] n338 n340
+--001 1
+1--0- 1
+-1--- 1
+.names priority[122] priority[123] req[121] req[122] n340 n341
+--001 1
+1--0- 1
+-1--- 1
+.names priority[124] priority[125] req[123] req[124] n341 n343
+--001 1
+1--0- 1
+-1--- 1
+.names priority[126] priority[127] req[125] req[126] req[127] n343 n344
+--0001 1
+1--00- 1
+-1--0- 1
+.names priority[0] req[0] n344 grant[0]
+-11 1
+11- 1
+.names priority[0] priority[1] req[0] req[1] n344 grant[1]
+--011 1
+1-01- 1
+-1-1- 1
+.names priority[2] req[0] req[1] req[2] n257 n344 grant[2]
+-001-1 1
+---11- 1
+1--1-- 1
+.names req[0] req[1] req[2] n344 n345
+0001 1
+.names priority[2] priority[3] req[2] req[3] n257 n345 grant[3]
+--01-1 1
+--011- 1
+1-01-- 1
+-1-1-- 1
+.names req[3] req[4] n258 n345 grant[4]
+01-1 1
+-11- 1
+.names priority[5] req[3] req[4] req[5] n258 n345 grant[5]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[3] req[4] req[5] req[6] n260 n345 grant[6]
+0001-1 1
+---11- 1
+.names req[0] req[1] req[2] req[3] req[4] req[5] n259
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[7] req[6] req[7] n259 n260 n344 grant[7]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[6] req[7] req[8] n259 n261 n344 grant[8]
+0010-1 1
+--1-1- 1
+.names req[6] req[7] n259 n261 n344 n346
+000-1 1
+---1- 1
+.names priority[9] req[8] req[9] n346 grant[9]
+-011 1
+1-1- 1
+.names priority[9] priority[10] req[8] req[9] req[10] n346 grant[10]
+--0011 1
+1--01- 1
+-1--1- 1
+.names req[6] req[7] req[8] req[9] req[10] n259 n262
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[11] req[11] n262 n263 n344 grant[11]
+-10-1 1
+-1-1- 1
+11--- 1
+.names req[11] n262 n344 n347
+001 1
+.names priority[11] priority[12] req[11] req[12] n263 n347 grant[12]
+--01-1 1
+--011- 1
+1-01-- 1
+-1-1-- 1
+.names req[12] req[13] n264 n347 grant[13]
+01-1 1
+-11- 1
+.names priority[14] req[12] req[13] req[14] n264 n347 grant[14]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[12] req[13] req[14] req[15] n265 n347 grant[15]
+0001-1 1
+---11- 1
+.names req[11] req[12] req[13] req[14] req[15] n262 n266
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[16] req[15] req[16] n265 n266 n344 grant[16]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[16] req[17] n266 n267 n344 grant[17]
+010-1 1
+-1-1- 1
+.names req[16] req[17] n266 n344 n348
+0001 1
+.names priority[18] req[17] req[18] n267 n348 grant[18]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[18] req[19] n268 n348 grant[19]
+01-1 1
+-11- 1
+.names priority[20] req[18] req[19] req[20] n268 n348 grant[20]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[18] req[19] req[20] req[21] n270 n348 grant[21]
+0001-1 1
+---11- 1
+.names req[16] req[17] req[18] req[19] req[20] n266 n269
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[22] req[21] req[22] n269 n270 n344 grant[22]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[21] req[22] req[23] n269 n271 n344 grant[23]
+0010-1 1
+--1-1- 1
+.names req[21] req[22] req[23] n269 n344 n349
+00001 1
+.names priority[24] req[23] req[24] n271 n349 grant[24]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[24] req[25] n272 n349 grant[25]
+01-1 1
+-11- 1
+.names priority[26] req[24] req[25] req[26] n272 n349 grant[26]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[21] req[22] req[23] req[24] req[25] req[26] n273
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[27] n273 n274 n349 grant[27]
+10-1 1
+1-1- 1
+.names priority[28] req[27] req[28] n273 n274 n349 grant[28]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[27] req[28] req[29] n273 n275 n349 grant[29]
+0010-1 1
+--1-1- 1
+.names req[27] req[28] req[29] n269 n273 n344 n350
+000001 1
+.names priority[30] req[29] req[30] n275 n350 grant[30]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[30] req[31] n276 n350 grant[31]
+01-1 1
+-11- 1
+.names priority[32] req[30] req[31] req[32] n276 n350 grant[32]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[27] req[28] req[29] req[30] req[31] req[32] n277
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[33] n277 n278 n350 grant[33]
+10-1 1
+1-1- 1
+.names priority[34] req[33] req[34] n277 n278 n350 grant[34]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[33] req[34] req[35] n277 n279 n350 grant[35]
+0010-1 1
+--1-1- 1
+.names req[33] req[34] req[35] n269 n273 n277 n280
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[36] req[35] req[36] n279 n280 n344 grant[36]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[36] req[37] n280 n281 n344 grant[37]
+010-1 1
+-1-1- 1
+.names req[36] req[37] n280 n344 n351
+0001 1
+.names priority[38] req[37] req[38] n281 n351 grant[38]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[38] req[39] n282 n351 grant[39]
+01-1 1
+-11- 1
+.names priority[40] req[38] req[39] req[40] n282 n351 grant[40]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[38] req[39] req[40] req[41] n284 n351 grant[41]
+0001-1 1
+---11- 1
+.names req[36] req[37] req[38] req[39] req[40] n280 n283
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[42] req[41] req[42] n283 n284 n344 grant[42]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[41] req[42] req[43] n283 n285 n344 grant[43]
+0010-1 1
+--1-1- 1
+.names req[41] req[42] req[43] n283 n344 n352
+00001 1
+.names priority[44] req[43] req[44] n285 n352 grant[44]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[44] req[45] n286 n352 grant[45]
+01-1 1
+-11- 1
+.names priority[46] req[44] req[45] req[46] n286 n352 grant[46]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[41] req[42] req[43] req[44] req[45] req[46] n287
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[47] n287 n288 n352 grant[47]
+10-1 1
+1-1- 1
+.names priority[48] req[47] req[48] n287 n288 n352 grant[48]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[47] req[48] req[49] n287 n289 n352 grant[49]
+0010-1 1
+--1-1- 1
+.names req[47] req[48] req[49] n283 n287 n344 n353
+000001 1
+.names priority[50] req[49] req[50] n289 n353 grant[50]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[50] req[51] n290 n353 grant[51]
+01-1 1
+-11- 1
+.names priority[52] req[50] req[51] req[52] n290 n353 grant[52]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[47] req[48] req[49] req[50] req[51] req[52] n291
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[53] n291 n292 n353 grant[53]
+10-1 1
+1-1- 1
+.names priority[54] req[53] req[54] n291 n292 n353 grant[54]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[53] req[54] req[55] n291 n293 n353 grant[55]
+0010-1 1
+--1-1- 1
+.names req[53] req[54] req[55] n283 n287 n291 n294
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[56] req[55] req[56] n293 n294 n344 grant[56]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[56] req[57] n294 n295 n344 grant[57]
+010-1 1
+-1-1- 1
+.names req[56] req[57] n294 n344 n354
+0001 1
+.names priority[58] req[57] req[58] n295 n354 grant[58]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[58] req[59] n296 n354 grant[59]
+01-1 1
+-11- 1
+.names priority[60] req[58] req[59] req[60] n296 n354 grant[60]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[58] req[59] req[60] req[61] n298 n354 grant[61]
+0001-1 1
+---11- 1
+.names req[56] req[57] req[58] req[59] req[60] n294 n297
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[62] req[61] req[62] n297 n298 n344 grant[62]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[61] req[62] req[63] n297 n299 n344 grant[63]
+0010-1 1
+--1-1- 1
+.names req[61] req[62] req[63] n297 n344 n355
+00001 1
+.names priority[64] req[63] req[64] n299 n355 grant[64]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[64] req[65] n300 n355 grant[65]
+01-1 1
+-11- 1
+.names priority[66] req[64] req[65] req[66] n300 n355 grant[66]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[61] req[62] req[63] req[64] req[65] req[66] n301
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[67] n301 n302 n355 grant[67]
+10-1 1
+1-1- 1
+.names priority[68] req[67] req[68] n301 n302 n355 grant[68]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[67] req[68] req[69] n301 n303 n355 grant[69]
+0010-1 1
+--1-1- 1
+.names req[67] req[68] req[69] n297 n301 n344 n356
+000001 1
+.names priority[70] req[69] req[70] n303 n356 grant[70]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[70] req[71] n304 n356 grant[71]
+01-1 1
+-11- 1
+.names priority[72] req[70] req[71] req[72] n304 n356 grant[72]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[67] req[68] req[69] req[70] req[71] req[72] n305
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[73] n305 n306 n356 grant[73]
+10-1 1
+1-1- 1
+.names priority[74] req[73] req[74] n305 n306 n356 grant[74]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[73] req[74] req[75] n305 n307 n356 grant[75]
+0010-1 1
+--1-1- 1
+.names req[73] req[74] req[75] n297 n301 n305 n308
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[76] req[75] req[76] n307 n308 n344 grant[76]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[76] req[77] n308 n309 n344 grant[77]
+010-1 1
+-1-1- 1
+.names req[76] req[77] n308 n344 n357
+0001 1
+.names priority[78] req[77] req[78] n309 n357 grant[78]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[78] req[79] n310 n357 grant[79]
+01-1 1
+-11- 1
+.names priority[80] req[78] req[79] req[80] n310 n357 grant[80]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[78] req[79] req[80] req[81] n312 n357 grant[81]
+0001-1 1
+---11- 1
+.names req[76] req[77] req[78] req[79] req[80] n308 n311
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[82] req[81] req[82] n311 n312 n344 grant[82]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[81] req[82] req[83] n311 n313 n344 grant[83]
+0010-1 1
+--1-1- 1
+.names req[81] req[82] req[83] n311 n344 n358
+00001 1
+.names priority[84] req[83] req[84] n313 n358 grant[84]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[84] req[85] n314 n358 grant[85]
+01-1 1
+-11- 1
+.names priority[86] req[84] req[85] req[86] n314 n358 grant[86]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[81] req[82] req[83] req[84] req[85] req[86] n315
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[87] n315 n316 n358 grant[87]
+10-1 1
+1-1- 1
+.names priority[88] req[87] req[88] n315 n316 n358 grant[88]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[87] req[88] req[89] n315 n317 n358 grant[89]
+0010-1 1
+--1-1- 1
+.names req[87] req[88] req[89] n311 n315 n344 n359
+000001 1
+.names priority[90] req[89] req[90] n317 n359 grant[90]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[90] req[91] n318 n359 grant[91]
+01-1 1
+-11- 1
+.names priority[92] req[90] req[91] req[92] n318 n359 grant[92]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[87] req[88] req[89] req[90] req[91] req[92] n319
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[93] n319 n320 n359 grant[93]
+10-1 1
+1-1- 1
+.names priority[94] req[93] req[94] n319 n320 n359 grant[94]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[93] req[94] req[95] n319 n321 n359 grant[95]
+0010-1 1
+--1-1- 1
+.names req[93] req[94] req[95] n311 n315 n319 n322
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[96] req[95] req[96] n321 n322 n344 grant[96]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[96] req[97] n322 n323 n344 grant[97]
+010-1 1
+-1-1- 1
+.names req[96] req[97] n322 n344 n360
+0001 1
+.names priority[98] req[97] req[98] n323 n360 grant[98]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[98] req[99] n324 n360 grant[99]
+01-1 1
+-11- 1
+.names priority[100] req[98] req[99] req[100] n324 n360 grant[100]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[98] req[99] req[100] req[101] n326 n360 grant[101]
+0001-1 1
+---11- 1
+.names req[96] req[97] req[98] req[99] req[100] n322 n325
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[102] req[101] req[102] n325 n326 n344 grant[102]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[101] req[102] req[103] n325 n327 n344 grant[103]
+0010-1 1
+--1-1- 1
+.names req[101] req[102] req[103] n325 n344 n361
+00001 1
+.names priority[104] req[103] req[104] n327 n361 grant[104]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[104] req[105] n328 n361 grant[105]
+01-1 1
+-11- 1
+.names priority[106] req[104] req[105] req[106] n328 n361 grant[106]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[101] req[102] req[103] req[104] req[105] req[106] n329
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[107] n329 n330 n361 grant[107]
+10-1 1
+1-1- 1
+.names priority[108] req[107] req[108] n329 n330 n361 grant[108]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[107] req[108] req[109] n329 n331 n361 grant[109]
+0010-1 1
+--1-1- 1
+.names req[107] req[108] req[109] n325 n329 n344 n362
+000001 1
+.names priority[110] req[109] req[110] n331 n362 grant[110]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[110] req[111] n332 n362 grant[111]
+01-1 1
+-11- 1
+.names priority[112] req[110] req[111] req[112] n332 n362 grant[112]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[107] req[108] req[109] req[110] req[111] req[112] n333
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names req[113] n333 n334 n362 grant[113]
+10-1 1
+1-1- 1
+.names priority[114] req[113] req[114] n333 n334 n362 grant[114]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[113] req[114] req[115] n333 n335 n362 grant[115]
+0010-1 1
+--1-1- 1
+.names req[113] req[114] req[115] n325 n329 n333 n336
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[116] req[115] req[116] n335 n336 n344 grant[116]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[116] req[117] n336 n337 n344 grant[117]
+010-1 1
+-1-1- 1
+.names req[116] req[117] n336 n344 n363
+0001 1
+.names priority[118] req[117] req[118] n337 n363 grant[118]
+-01-1 1
+-011- 1
+1-1-- 1
+.names req[118] req[119] n338 n363 grant[119]
+01-1 1
+-11- 1
+.names priority[120] req[118] req[119] req[120] n338 n363 grant[120]
+-001-1 1
+--011- 1
+1--1-- 1
+.names req[118] req[119] req[120] req[121] n340 n363 grant[121]
+0001-1 1
+---11- 1
+.names req[116] req[117] req[118] req[119] req[120] n336 n339
+-----1 1
+----1- 1
+---1-- 1
+--1--- 1
+-1---- 1
+1----- 1
+.names priority[122] req[121] req[122] n339 n340 n344 grant[122]
+-010-1 1
+-01-1- 1
+1-1--- 1
+.names req[121] req[122] req[123] n339 n341 n344 grant[123]
+0010-1 1
+--1-1- 1
+.names req[121] req[122] req[123] n339 n342
+---1 1
+--1- 1
+-1-- 1
+1--- 1
+.names priority[124] req[123] req[124] n341 n342 n344 grant[124]
+-01-01 1
+-011-- 1
+1-1--- 1
+.names req[124] req[125] n342 n343 n344 grant[125]
+010-1 1
+-1-1- 1
+.names req[124] n342 n343 n344 n364
+00-1 1
+--1- 1
+.names priority[126] req[125] req[126] n364 grant[126]
+-011 1
+1-1- 1
+.names priority[126] priority[127] req[125] req[126] req[127] n364 grant[127]
+--0011 1
+1--01- 1
+-1--1- 1
+.names req[124] req[125] req[126] req[127] n342 anyGrant
+----1 1
+---1- 1
+--1-- 1
+-1--- 1
+1---- 1
+.end
