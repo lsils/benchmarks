@@ -1,0 +1,984 @@
+.model i2c
+.inputs pi000 pi001 pi002 pi003 pi004 pi005 pi006 pi007 pi008 pi009 pi010 pi011 pi012 pi013 pi014 pi015 pi016 pi017 pi018 pi019 pi020 pi021 pi022 pi023 pi024 pi025 pi026 pi027 pi028 pi029 pi030 pi031 pi032 pi033 pi034 pi035 pi036 pi037 pi038 pi039 pi040 pi041 pi042 pi043 pi044 pi045 pi046 pi047 pi048 pi049 pi050 pi051 pi052 pi053 pi054 pi055 pi056 pi057 pi058 pi059 pi060 pi061 pi062 pi063 pi064 pi065 pi066 pi067 pi068 pi069 pi070 pi071 pi072 pi073 pi074 pi075 pi076 pi077 pi078 pi079 pi080 pi081 pi082 pi083 pi084 pi085 pi086 pi087 pi088 pi089 pi090 pi091 pi092 pi093 pi094 pi095 pi096 pi097 pi098 pi099 pi100 pi101 pi102 pi103 pi104 pi105 pi106 pi107 pi108 pi109 pi110 pi111 pi112 pi113 pi114 pi115 pi116 pi117 pi118 pi119 pi120 pi121 pi122 pi123 pi124 pi125 pi126 pi127 pi128 pi129 pi130 pi131 pi132 pi133 pi134 pi135 pi136 pi137 pi138 pi139 pi140 pi141 pi142 pi143 pi144 pi145 pi146
+.outputs po000 po001 po002 po003 po004 po005 po006 po007 po008 po009 po010 po011 po012 po013 po014 po015 po016 po017 po018 po019 po020 po021 po022 po023 po024 po025 po026 po027 po028 po029 po030 po031 po032 po033 po034 po035 po036 po037 po038 po039 po040 po041 po042 po043 po044 po045 po046 po047 po048 po049 po050 po051 po052 po053 po054 po055 po056 po057 po058 po059 po060 po061 po062 po063 po064 po065 po066 po067 po068 po069 po070 po071 po072 po073 po074 po075 po076 po077 po078 po079 po080 po081 po082 po083 po084 po085 po086 po087 po088 po089 po090 po091 po092 po093 po094 po095 po096 po097 po098 po099 po100 po101 po102 po103 po104 po105 po106 po107 po108 po109 po110 po111 po112 po113 po114 po115 po116 po117 po118 po119 po120 po121 po122 po123 po124 po125 po126 po127 po128 po129 po130 po131 po132 po133 po134 po135 po136 po137 po138 po139 po140 po141
+.names pi108 po000
+1 1
+.names pi083 po001
+1 1
+.names pi104 po002
+1 1
+.names pi103 po003
+1 1
+.names pi102 po004
+1 1
+.names pi105 po005
+1 1
+.names pi107 po006
+1 1
+.names pi101 po007
+1 1
+.names pi126 po008
+1 1
+.names pi121 po009
+1 1
+.names pi001 po010
+1 1
+.names pi000 po011
+1 1
+.names pi130 po013
+1 1
+.names pi128 po014
+1 1
+.names pi007 pi008 pi010 pi013 pi014 pi021 new_w147
+000001 1
+000010 1
+000100 1
+001000 1
+010000 1
+100000 1
+.names pi000 pi008 pi010 pi013 pi014 pi021 new_w148
+000000 0
+.names pi054 pi005 pi009 pi011 pi022 pi056 new_w149
+--0010 0
+-0-100 0
+-01-00 0
+-100-0 0
+0----- 0
+.names pi000 pi054 pi003 pi129 new_w152
+10-- 1
+--1- 1
+---1 1
+.names pi005 pi006 pi009 pi012 pi017 pi019 new_fc2_or_2
+000000 0
+.names pi004 pi011 pi016 pi017 pi018 pi022 new_fc2_or_5
+000000 0
+.names pi005 pi006 pi007 pi009 pi012 pi013 new_fc2_or_0
+000000 0
+.names pi017 pi054 pi003 pi129 new_w156
+01-- 1
+--1- 1
+---1 1
+.names pi005 pi006 pi007 pi009 pi012 pi013 new_w157
+-00000 0
+0-0000 0
+00-000 0
+000-00 0
+0000-0 0
+00000- 0
+.names pi004 pi008 pi010 pi014 pi019 pi021 new_fc2_or_1
+000000 0
+.names pi011 pi016 pi018 pi022 pi003 pi129 new_fc2_or_4
+000000 0
+.names pi045 pi024 pi049 pi015 pi082 new_w161
+----0 0
+0000- 0
+.names pi047 pi048 pi046 pi041 pi043 pi082 new_w162
+-----0 0
+00000- 0
+.names pi038 pi050 pi044 pi042 pi040 pi082 new_w163
+-----0 0
+00000- 0
+.names pi020 pi122 pi127 pi065 pi002 pi082 new_w164
+---10- 1
+--01-0 1
+-0-1-0 1
+-11-0- 1
+0---11 1
+1---01 1
+.names pi061 pi118 new_w168
+00 0
+.names pi113 pi123 pi000 new_w169
+001 1
+.names pi003 pi054 pi129 new_w172
+000 0
+.names pi017 pi025 pi029 pi059 pi028 new_w175
+00001 1
+.names pi017 pi028 pi029 pi059 pi025 new_w177
+00001 1
+.names pi054 pi003 pi007 pi011 pi016 pi129 new_fc2_c_2
+--0001 0
+-1000- 0
+00---0 0
+.names pi004 pi007 pi008 pi010 pi013 pi014 new_fc2_or_3
+000000 0
+.names pi054 pi003 pi009 pi010 pi012 pi129 new_fc2_c_0
+--0001 0
+-1000- 0
+00---0 0
+.names pi007 pi011 pi013 pi016 pi018 pi022 new_fc2_oh_0
+1----- 0
+-00000 0
+-11--- 0
+-1-1-- 0
+-1--1- 0
+-1---1 0
+--11-- 0
+--1-1- 0
+--1--1 0
+---11- 0
+---1-1 0
+----11 0
+.names pi017 pi025 pi028 pi059 pi029 new_w189
+00001 1
+.names pi024 pi045 pi082 pi129 new_w194
+--00 0
+00-0 0
+.names pi020 pi002 pi129 pi049 pi015 pi082 new_w195
+00--0- 0
+--1-1- 0
+---10- 0
+-----0 0
+.names pi049 pi015 pi122 pi127 pi082 pi070 new_w196
+---001 1
+--0-01 1
+-0---1 1
+-011-- 1
+1---1- 1
+.names pi017 pi025 pi028 pi029 pi059 pi054 new_w199
+-00101 1
+000011 1
+1----0 1
+.names pi054 pi003 pi018 pi021 pi022 pi129 new_fc2_c_1
+--0001 0
+-1000- 0
+00---0 0
+.names pi002 pi122 pi127 pi071 pi082 pi020 new_w203
+---001 0
+--00-0 0
+-0-0-0 0
+-11-01 0
+1---10 0
+.names pi023 pi055 pi129 pi061 po038
+01-- 0
+--1- 0
+---0 0
+.names pi045 pi024 pi049 pi015 pi020 pi002 new_w208
+000000 0
+.names pi046 pi041 pi043 pi047 pi048 pi045 new_w209
+000000 0
+.names pi129 pi044 pi042 pi082 new_w210
+0001 1
+.names pi082 pi063 pi024 pi122 pi127 pi129 new_w211
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi003 pi026 pi027 pi053 pi129 new_w214
+00000 0
+.names pi003 pi129 pi026 pi027 pi053 pi058 new_w215
+1----- 0
+-1---- 0
+--0000 0
+--11-- 0
+--1-1- 0
+--1--1 0
+---11- 0
+---1-1 0
+----11 0
+.names pi026 pi039 pi051 pi052 pi027 pi116 new_w216
+1000-- 0
+-1--1- 0
+--1-1- 0
+---11- 0
+-----0 0
+.names pi097 pi095 pi096 pi110 pi100 pi025 new_w213
+---1-1 1
+--001- 1
+00--01 1
+.names pi026 pi027 pi100 pi025 pi053 pi116 new_w217
+----11 1
+---1-0 1
+001--1 1
+.names pi110 pi096 pi116 pi026 pi100 pi085 new_w219
+1----0 0
+-1---0 0
+--00-1 0
+---00- 0
+---1-0 0
+.names pi110 pi026 pi053 pi096 pi095 pi027 new_w221
+-----1 1
+00001- 1
+.names pi097 pi096 pi110 pi100 pi095 pi028 new_w223
+--1--1 1
+-0001- 1
+0--001 1
+.names pi100 pi085 pi028 pi116 new_w224
+--00 0
+11-1 0
+.names pi096 pi029 pi110 pi100 pi095 pi097 new_w226
+1-0--1 0
+-01--- 0
+-0---0 0
+--01-- 0
+--0-1- 0
+.names pi097 pi058 pi029 pi116 new_w227
+--10 1
+11-1 1
+.names pi030 pi060 pi088 pi109 pi129 pi106 po045
+0--0-0 0
+-0-1-0 0
+--0--1 0
+----1- 0
+.names pi030 pi031 pi089 pi109 pi129 pi106 po046
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi031 pi032 pi099 pi109 pi129 pi106 po047
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi032 pi033 pi090 pi109 pi129 pi106 po048
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi033 pi034 pi091 pi109 pi129 pi106 po049
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi034 pi035 pi092 pi109 pi129 pi106 po050
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi035 pi036 pi098 pi109 pi129 pi106 po051
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi036 pi037 pi093 pi109 pi129 pi106 po052
+0--1-0 0
+-0-0-0 0
+--0--1 0
+----1- 0
+.names pi044 pi042 pi040 pi082 new_w237
+0001 1
+.names pi127 pi122 pi082 pi129 new_w193
+--10 1
+11-0 1
+.names pi082 pi050 pi122 pi127 pi074 pi129 new_w238
+---000 0
+--0-00 0
+11---0 0
+.names pi106 pi051 pi052 pi109 pi039 pi129 po054
+00011- 0
+01--0- 0
+0-1-0- 0
+0--00- 0
+-----1 0
+.names pi082 pi073 pi040 pi122 pi127 pi129 new_w241
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi129 pi046 pi082 new_w243
+001 1
+.names pi082 pi076 pi041 pi122 pi127 pi129 new_w244
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi072 pi044 pi122 pi127 pi082 pi042 new_w246
+--1100 1
+-011-0 1
+-1--11 1
+1--00- 1
+1-0-0- 1
+10---0 1
+.names pi129 pi046 pi041 pi082 new_w248
+0001 1
+.names pi082 pi077 pi043 pi122 pi127 pi129 new_w249
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi042 pi122 pi127 pi044 pi082 pi067 new_w251
+---0-1 1
+--0-01 1
+-0--01 1
+-110-- 1
+1--01- 1
+.names pi082 pi068 pi045 pi122 pi127 pi129 new_w253
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi129 pi046 pi041 pi043 pi047 pi082 new_w255
+000001 1
+.names pi048 pi122 pi127 pi075 pi082 pi046 new_w256
+---001 0
+--00-0 0
+-0-0-0 0
+-11-01 0
+1---10 0
+.names pi046 pi041 pi043 pi082 new_w258
+0001 1
+.names pi082 pi048 pi122 pi127 pi064 pi129 new_w259
+---000 0
+--0-00 0
+11---0 0
+.names pi082 pi062 pi048 pi122 pi127 pi129 new_w261
+--1110 0
+-0--00 0
+-0-0-0 0
+1-1--0 0
+.names pi082 pi069 pi049 pi122 pi127 pi129 new_w263
+--011- 1
+-1--00 1
+-1-0-0 1
+1-1--0 1
+.names pi044 pi042 pi040 pi038 pi082 new_w265
+00001 1
+.names pi082 pi048 pi122 pi127 pi066 pi129 new_w266
+---000 0
+--0-00 0
+11---0 0
+.names pi106 pi051 pi109 pi129 po066
+000- 0
+011- 0
+---1 0
+.names pi106 pi051 pi109 pi052 pi129 po067
+0011- 0
+01-0- 0
+0-00- 0
+----1 0
+.names pi095 pi100 pi129 po134
+00- 0
+--1 0
+.names pi096 pi110 pi058 pi053 pi097 pi085 new_w271
+---1-1 1
+--1-10 1
+00-010 1
+.names pi122 pi123 pi129 pi114 po070
+0001 1
+.names pi026 pi058 pi116 new_w275
+-10 1
+1-1 1
+.names pi095 pi097 pi100 pi059 pi096 pi110 new_w279
+---1-1 1
+--1-10 1
+-1--10 1
+0001-- 1
+1---10 1
+.names pi123 pi060 pi117 pi122 po075
+-1-1 1
+-11- 1
+1-00 1
+.names pi114 pi122 pi129 pi123 po076
+0001 1
+.names pi129 pi138 pi132 pi133 pi131 new_w283
+00111 1
+.names pi031 pi089 pi087 pi119 pi137 pi136 new_w305
+---100 1
+--1-10 1
+-1--01 1
+1---11 1
+.names pi035 pi093 pi115 pi138 pi137 pi136 new_w306
+---000 0
+---111 0
+--111- 0
+-0-1-1 0
+0---11 0
+.names pi095 pi097 pi100 pi058 pi110 new_w309
+000-- 0
+---1- 0
+----1 0
+.names pi136 pi137 pi132 pi133 pi082 pi131 new_w319
+001111 1
+.names pi131 pi132 pi133 pi003 pi110 pi129 new_w321
+---000 0
+111--0 0
+.names pi096 pi037 pi124 pi065 pi138 pi137 new_w328
+---000 1
+--1-10 1
+-1--01 1
+1---11 1
+.names pi034 pi066 pi069 pi079 pi137 pi136 new_w330
+---110 1
+--1-01 1
+-1--00 1
+1---11 1
+.names pi033 pi063 pi074 pi078 pi137 pi136 new_w332
+---110 1
+--1-00 1
+-1--01 1
+1---11 1
+.names pi032 pi068 pi073 pi084 pi137 pi136 new_w334
+---110 1
+--1-00 1
+-1--01 1
+1---11 1
+.names pi092 pi100 pi070 pi080 pi136 pi138 new_w336
+---100 1
+--0-10 1
+-1--01 1
+1---11 1
+.names pi036 pi098 pi081 pi023 pi137 pi136 new_w339
+---100 1
+--1-10 1
+-1--01 1
+1---11 1
+.names pi088 pi097 pi138 pi137 pi136 new_w340
+0-1-1 0
+-01-0 0
+--111 0
+---00 0
+.names pi111 pi030 pi120 pi064 pi138 pi137 new_w342
+---000 1
+--1-10 1
+-1--01 1
+1---11 1
+.names pi097 pi003 pi129 pi053 pi058 pi116 po125
+1---1- 0
+-1---- 0
+--1--- 0
+---00- 0
+---11- 0
+-----0 0
+.names pi129 pi131 pi132 pi133 new_w346
+0111 1
+.names pi011 pi022 pi113 pi003 pi129 pi054 po128
+00---1 0
+--1--0 0
+---1-- 0
+----1- 0
+.names pi123 pi129 po129
+00 0
+.names pi129 pi122 po132
+01 0
+.names pi003 pi110 pi120 pi111 pi129 po135
+000-- 0
+---1- 0
+----1 0
+.names pi129 pi120 pi081 po136
+011 1
+.names pi129 pi134 po137
+00 0
+.names pi129 pi135 po138
+00 0
+.names pi129 pi057 po139
+01 1
+.names pi096 pi125 pi003 pi129 po140
+--10 1
+01-0 1
+.names pi126 pi132 pi133 po141
+011 1
+.names po012
+1
+.names pi004 pi007 pi009 pi012 pi054 new_w152 po131
+-----1 0
+----0- 0
+0000-- 0
+.names new_w147 new_w148 new_w149 new_fc2_or_2 new_fc2_or_5 new_w152 po015
+011--- 1
+--11-- 1
+--1-1- 1
+-----1 1
+.names new_w157 pi001 new_fc2_or_1 new_fc2_or_4 new_w156 new_fc2_or_0 po016
+1---11 1
+-1--0- 1
+-1---0 1
+--1-1- 1
+---11- 1
+.names new_w164 new_w161 new_w162 new_w163 pi002 pi129 po017
+1000-- 0
+-1--0- 0
+--1-0- 0
+---10- 0
+-----1 0
+.names new_fc2_or_5 new_fc2_or_1 new_fc2_or_0 new_w168 pi129 new_w169 po018
+----1- 0
+---1-0 0
+000--0 0
+.names new_fc2_or_2 new_fc2_or_4 pi010 new_w147 pi004 new_w172 po019
+----10 1
+001101 1
+.names new_fc2_or_4 new_fc2_or_0 new_fc2_or_1 pi017 pi019 new_w172 po034
+----10 1
+0001-1 1
+.names new_fc2_or_4 new_fc2_or_0 new_fc2_or_1 new_w175 pi005 new_w172 po020
+----10 1
+0001-1 1
+.names new_fc2_or_4 new_fc2_or_0 new_fc2_or_1 new_w177 pi006 new_w172 po021
+----10 1
+0001-1 1
+.names new_fc2_or_2 new_fc2_or_5 pi008 new_w147 pi007 new_fc2_c_2 po022
+----10 1
+0011-1 1
+.names new_fc2_or_5 new_w157 new_fc2_or_1 pi006 pi016 new_fc2_c_2 po031
+----10 1
+0001-1 1
+.names new_fc2_or_4 new_fc2_or_2 new_fc2_or_3 pi021 pi008 new_w172 po023
+----10 1
+0001-1 1
+.names new_fc2_or_2 new_fc2_or_5 pi014 new_w147 pi010 new_fc2_c_0 po025
+----10 1
+0011-1 1
+.names new_fc2_or_1 new_fc2_or_2 pi011 new_fc2_oh_0 pi009 new_fc2_c_0 po024
+----10 1
+0011-1 1
+.names new_fc2_or_1 new_fc2_or_2 pi022 new_fc2_oh_0 pi011 new_fc2_c_2 po026
+----10 1
+0011-1 1
+.names new_fc2_or_1 new_fc2_or_2 pi018 new_fc2_oh_0 pi012 new_fc2_c_0 po027
+----10 1
+0011-1 1
+.names new_fc2_or_4 new_fc2_or_1 new_fc2_or_2 new_fc2_oh_0 pi014 new_w172 po029
+----10 1
+0001-1 1
+.names new_fc2_or_4 new_fc2_or_0 new_fc2_or_1 new_w189 pi013 new_w172 po028
+----10 1
+0001-1 1
+.names new_w196 pi015 new_w163 new_w162 new_w194 new_w195 po030
+010001 0
+1----0 0
+-01--- 0
+-0-1-- 0
+-0--1- 0
+--1--0 0
+---1-0 0
+----10 0
+.names new_fc2_or_4 pi029 new_fc2_or_0 new_fc2_or_1 new_w172 new_w199 po032
+----01 1
+0000-1 1
+.names new_w199 pi029 pi118 pi129 pi054 po133
+--100 1
+11-01 1
+.names new_fc2_or_1 new_fc2_or_2 pi016 new_fc2_oh_0 pi018 new_fc2_c_1 po033
+----10 1
+0011-1 1
+.names new_fc2_or_0 new_fc2_or_3 new_fc2_or_5 pi019 pi021 new_fc2_c_1 po036
+----10 1
+000101 1
+.names new_fc2_or_5 new_w157 new_fc2_or_1 pi005 pi022 new_fc2_c_1 po037
+----10 1
+0001-1 1
+.names new_w203 new_w161 new_w162 new_w163 pi020 pi129 po035
+1000-- 0
+-1--0- 0
+--1-0- 0
+---10- 0
+-----1 0
+.names new_w208 new_w211 new_w163 new_w209 pi024 new_w210 po039
+---101 0
+--0011 0
+--1-0- 0
+-1---0 0
+01---- 0
+.names pi060 pi116 pi057 pi085 new_w214 new_w215 po072
+01--01 0
+-00--- 0
+--0-1- 0
+--0--0 0
+---1-1 0
+----10 0
+.names pi116 pi058 pi027 pi085 new_w216 new_w215 po073
+00--0- 0
+-01-0- 0
+--0-1- 0
+---1-- 0
+-----0 0
+.names pi027 new_w216 pi116 pi003 pi129 pi026 po124
+10---1 0
+-00--- 0
+-1---0 0
+---1-- 0
+----1- 0
+.names new_w213 new_w216 new_w217 new_w214 pi085 new_w215 po040
+0---00 0
+-00--1 0
+-11--1 0
+--00-1 0
+--0-1- 0
+---1-0 0
+----11 0
+.names pi116 new_w216 new_w214 pi026 new_w219 new_w215 po041
+--0-10 1
+-1-101 1
+0--101 1
+.names pi100 new_w216 new_w221 pi085 new_w215 new_w214 po042
+1----0 0
+-0-1-- 0
+-1---1 0
+--00-- 0
+----01 0
+----10 0
+.names new_w216 new_w223 new_w214 new_w224 new_w215 pi085 po043
+--0101 1
+-10-00 1
+0--110 1
+.names new_w226 new_w214 new_w227 new_w215 pi085 po044
+--110 1
+-0101 1
+10-00 1
+.names pi122 pi127 new_w193 new_w162 new_w208 new_w163 po069
+--0--- 1
+-0-000 1
+0--000 1
+.names new_w208 new_w162 pi038 new_w193 new_w238 new_w237 po053
+---01- 0
+--01-0 0
+--1--1 0
+00--11 0
+.names new_w208 new_w162 pi040 new_w163 new_w241 new_w210 po055
+----10 0
+--01-0 0
+--1--1 0
+00-01- 0
+.names new_w244 new_w208 new_w162 new_w163 pi041 new_w243 po056
+--1-00 0
+1----0 0
+--1011 0
+---10- 0
+1000-- 0
+.names new_w208 new_w162 pi129 new_w210 new_w163 new_w246 po057
+1-01-- 1
+-101-- 1
+--01-0 1
+--0-00 1
+--0-11 1
+.names new_w249 new_w208 new_w162 new_w163 pi043 new_w248 po058
+--1-00 0
+1----0 0
+--1011 0
+---10- 0
+1000-- 0
+.names new_w208 new_w162 pi129 new_w210 new_w163 new_w251 po059
+1-01-- 1
+-101-- 1
+--01-0 1
+--0-00 1
+--0-11 1
+.names new_w208 new_w163 new_w253 new_w243 new_w162 pi045 po060
+-00-00 1
+--0-11 1
+-1-1-1 1
+--000- 1
+10110- 1
+.names new_w208 new_w255 pi129 new_w243 new_w163 new_w256 po061
+---001 0
+---11- 0
+--1--- 0
+01---1 0
+.names new_w208 new_w259 new_w163 new_w258 pi047 new_w193 po062
+01--0- 0
+-1---0 0
+--0111 0
+--1-01 0
+---001 0
+.names new_w208 pi082 pi048 new_w163 new_w255 new_w261 po063
+--0010 1
+--1-00 1
+--11-0 1
+-0---0 1
+1--011 1
+.names new_w195 new_w163 new_w162 new_w194 new_w263 pi049 po064
+1000-0 1
+---111 1
+--10-1 1
+-1-0-1 1
+-0000- 1
+.names new_w208 new_w255 pi050 new_w193 new_w266 new_w265 po065
+---01- 0
+--01-0 0
+--1--1 0
+01--11 0
+.names po134 pi053 new_w214 pi116 new_w215 new_w271 po068
+--0111 1
+-1-010 1
+0-0-01 1
+.names pi094 pi037 new_w214 pi085 new_w275 new_w215 po071
+0---11 0
+-01-0- 0
+-0---0 0
+--1--0 0
+---1-1 0
+.names new_w279 new_w214 pi116 pi059 new_w215 pi085 po074
+--0110 1
+-00101 1
+10--00 1
+.names pi140 pi129 pi137 pi136 pi062 new_w283 po077
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi142 pi129 pi137 pi136 pi063 new_w283 po078
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi139 pi137 pi136 new_w283 pi064 pi129 po079
+1011-- 1
+-1--0- 1
+--0-0- 1
+---00- 1
+-----1 1
+.names pi146 pi129 pi137 pi136 pi065 new_w283 po080
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi143 pi129 pi136 pi137 pi066 new_w283 po081
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi139 pi129 pi136 pi137 pi067 new_w283 po082
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi141 pi129 pi137 pi136 pi068 new_w283 po083
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi143 pi129 pi137 pi136 pi069 new_w283 po084
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi144 pi137 pi136 new_w283 pi129 pi070 po085
+---001 0
+--0-01 0
+-1--01 0
+0011-- 0
+.names pi145 pi129 pi137 pi136 pi071 new_w283 po086
+1-01-1 1
+-1---0 1
+--1-0- 1
+---00- 1
+----00 1
+.names pi140 pi129 pi136 pi137 pi072 new_w283 po087
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi141 pi129 pi136 pi137 pi073 new_w283 po088
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi142 pi129 pi136 pi137 pi074 new_w283 po089
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi144 pi129 pi136 pi137 pi075 new_w283 po090
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi145 pi129 pi136 pi137 pi076 new_w283 po091
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi146 pi129 pi136 pi137 pi077 new_w283 po092
+1-00-1 1
+-1---0 1
+--1-0- 1
+---10- 1
+----00 1
+.names pi142 pi136 pi137 new_w283 pi078 pi129 po093
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi143 pi136 pi137 new_w283 pi079 pi129 po094
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi144 pi136 pi137 new_w283 pi080 pi129 po095
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi145 pi136 pi137 new_w283 pi081 pi129 po096
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi146 pi136 pi137 new_w283 pi082 pi129 po097
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi141 pi136 pi137 new_w283 pi084 pi129 po099
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi139 pi136 pi137 new_w283 pi086 pi129 po101
+0011-- 0
+-1--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi140 pi136 pi137 new_w283 pi129 pi087 po102
+---001 1
+--0-01 1
+-1--01 1
+1011-- 1
+.names pi139 pi129 pi137 pi136 pi088 new_w283 po103
+0-11-1 0
+-1---0 0
+--0-0- 0
+---00- 0
+----00 0
+.names pi140 pi136 pi137 new_w283 pi089 pi129 po104
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi142 pi136 pi137 new_w283 pi090 pi129 po105
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi143 pi136 pi137 new_w283 pi091 pi129 po106
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi144 pi136 pi137 new_w283 pi092 pi129 po107
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi146 pi136 pi137 new_w283 pi093 pi129 po108
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi145 pi136 pi137 new_w283 pi098 pi129 po113
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi141 pi136 pi137 new_w283 pi099 pi129 po114
+0111-- 0
+-0--0- 0
+--0-0- 0
+---00- 0
+-----1 0
+.names pi062 pi072 new_w305 new_w306 pi137 pi138 po098
+---111 1
+--1-01 1
+--1-10 1
+-0-000 1
+0--100 1
+.names new_w309 pi096 pi116 new_w275 new_w214 pi085 po100
+--0001 1
+11--00 1
+.names pi003 pi129 pi116 new_w309 new_w214 pi085 po121
+---100 1
+001--1 1
+.names pi142 pi094 pi138 new_w319 pi129 po109
+0-11- 0
+-00-- 0
+-0-0- 0
+----1 0
+.names pi143 pi095 pi138 new_w319 new_w321 po110
+0-11- 0
+-00-- 0
+-0-0- 0
+----1 0
+.names pi146 pi096 pi138 new_w319 new_w321 po111
+0-11- 0
+-00-- 0
+-0-0- 0
+----1 0
+.names pi145 pi097 pi138 new_w319 new_w321 po112
+0-11- 0
+-00-- 0
+-0-0- 0
+----1 0
+.names pi144 pi100 pi138 new_w319 new_w321 po115
+0-11- 0
+-00-- 0
+-0-0- 0
+----1 0
+.names pi082 pi077 new_w328 new_w306 pi138 pi136 po116
+---111 1
+--1-01 1
+--1-10 1
+-0-000 1
+1--100 1
+.names pi091 pi095 new_w330 pi136 pi137 pi138 po117
+--0-00 1
+--1-10 1
+-1-011 1
+1--101 1
+.names pi090 pi094 new_w332 pi136 pi137 pi138 po118
+--0-00 1
+--1-10 1
+-1-011 1
+1--101 1
+.names pi099 pi112 new_w334 pi136 pi137 pi138 po119
+--0-00 1
+--1-10 1
+-0-011 1
+1--101 1
+.names pi125 pi075 new_w336 new_w306 pi136 pi137 po120
+---111 1
+--1-01 1
+--1-10 1
+-0-000 1
+1--100 1
+.names pi071 pi076 new_w339 pi137 pi138 new_w340 po122
+---111 1
+--101- 1
+--11-1 1
+-0--00 1
+0--001 1
+.names pi086 pi067 new_w342 pi136 pi138 new_w340 po123
+---111 1
+--101- 1
+--11-1 1
+-0--00 1
+1--001 1
+.names pi139 pi111 pi138 new_w319 new_w346 po126
+0-11- 0
+-00-- 0
+-0-0- 0
+----0 0
+.names pi141 pi112 pi138 new_w319 new_w346 po127
+0-11- 0
+-10-- 0
+-1-0- 0
+----0 0
+.names pi140 pi115 pi138 new_w319 new_w346 po130
+0-11- 0
+-10-- 0
+-1-0- 0
+----0 0
+.end
